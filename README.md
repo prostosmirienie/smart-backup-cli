@@ -21,3 +21,7 @@ Requirements, architecture, and the project plan can be found in the [`specs/`](
 - **Current phase (MVP)**: Focus on local and external USB drives.
 - **Future plans**: Add support for remote backends (SFTP, S3, Backblaze B2) and cloud storage providers.
 - **Cross-platform**: While initially targeting Linux, the architecture is designed to be easily portable to macOS and Windows (WSL).
+
+### Prerequisites
+- `restic` (backup engine) - install via `sudo apt install restic` on Debian/Ubuntu.
+- Python 3.10+
